@@ -42,13 +42,13 @@ A web application that takes user input through a form and returns a personalize
 
 ### 📊 GitHub Stats
 
-![Yache's GitHub stats](https://github-readme-stats.vercel.app/api?username=YacheTechie&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Yache's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yacheabdi&show_icons=true&theme=dark&hide_border=true&count_private=true)
 
 ---
 
 ### 📫 Contact
 
-- GitHub: [@YacheTechie](https://github.com/YacheTechie)
+- GitHub: [@Yacheabdi](https://github.com/YacheTechie)
 - Location: Nyeri, Kenya
 
 ---
